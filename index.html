@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Password Generator</title>
+    <style>
+      body{font-family:Arial,Helvetica,sans-serif;margin:24px}
+      label{display:block;margin:8px 0}
+      input[type="text"]{width:100%;padding:8px;font-size:16px}
+      .controls{max-width:480px}
+      button{padding:8px 12px;margin-top:8px}
+      .output{margin-top:16px;font-weight:700}
+    </style>
+  </head>
+  <body>
+    <h1>Password Generator</h1>
+    <div class="controls">
+      <label>Length: <input id="length" type="number" value="16" min="1"/></label>
+      <label><input id="lowercase" type="checkbox" checked/> Lowercase</label>
+      <label><input id="uppercase" type="checkbox" checked/> Uppercase</label>
+      <label><input id="numbers" type="checkbox" checked/> Numbers</label>
+      <label><input id="symbols" type="checkbox" checked/> Symbols</label>
+      <button id="gen">Generate</button>
+      <div class="output">Result: <input id="result" type="text" readonly/></div>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
